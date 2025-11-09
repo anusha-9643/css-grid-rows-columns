@@ -1,0 +1,27 @@
+.grid-container {
+  display: grid;
+  grid-template-columns: 150px 2fr auto;
+  grid-template-rows: 100px 120px;
+  gap: 16px;
+  row-gap: 20px;
+  column-gap: 10px;
+  width: 80%;
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 20px;
+  background-color: #f0f8ff;
+  border: 2px solid #4b9cd3;
+  border-radius: 8px;
+}
+
+.grid-item {
+  background-color: #76b1db;
+  border: 1px solid #4b9cd3;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 1.1em;
+  color: #fff;
+  border-radius: 6px;
+}
